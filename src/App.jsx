@@ -26,7 +26,7 @@ export default function App() {
 
   return (
     <main style={{ fontFamily: 'system-ui', maxWidth: 560, margin: '40px auto' }}>
-      <h1>Vibe Sample Notes v2</h1>
+      <h1>Vibe Sample Notes v3</h1>
       <p>Backend: {health}</p>
       <form onSubmit={add}>
         <input value={text} onChange={(e) => setText(e.target.value)} placeholder="Ghi chú mới" />
